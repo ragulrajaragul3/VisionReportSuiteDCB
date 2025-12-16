@@ -1,0 +1,15 @@
+HELP.md
+target/
+
+
+### STS ###
+.apt_generated
+*.class
+target/
+
+.project
+.settings
+.springBeans
+.sts4-cache
+
+

@@ -1,0 +1,17 @@
+<CHART_XML>
+	<chart showValue="0" lowerlimit="!@#R_VALUE_1!@#" upperlimit="!@#END_VALUE!@#" theme="fusion" formatNumberScale="1" baseFontSize="12" legendItemFontSize="12">
+	    <colorrange>
+	        <color minvalue="!@#R_VALUE_1!@#" maxvalue="!@#R_VALUE_2!@#" code="#e44a00" />
+	        <color minvalue="!@#R_VALUE_2!@#" maxvalue="!@#TREND_LINE!@#" code="#f8bd19" />
+	        <color minvalue="!@#TREND_LINE!@#" maxvalue="!@#END_VALUE!@#" code="#6baa01" />
+	    </colorrange>
+	    <dials>
+	        <dial showValue="1"  value="!@#METER_VALUE!@#" />
+	    </dials>
+	    <trendpoints>
+			<point showValue="1" startValue="!@#TREND_LINE!@#" formatNumberScale="1"           
+showHoverEffect ="1" trendValueDistance= "3" displayValue="Budget [!@#TREND_VALUE!@#]" color ="#0075c2" thickness= "2" alpha= "100">
+			</point>
+	    </trendpoints>
+	</chart>
+</CHART_XML>

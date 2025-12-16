@@ -1,0 +1,17 @@
+<div style='font-family: "Myriad Pro Regular",Century Gothic;'>                                    
+                                                            
+Dear ${mailAlert.toUserName},
+
+The User ${mailAlert.makerUserName} submitted the budget for the below Details for your Verification.
+
+Country : ${mailAlert.country}, LE Book : ${mailAlert.leBook}, Year : ${mailAlert.year}, Data Source : ${mailAlert.dataSource}   
+
+
+Kindly Login to the Application : http://visionsunoida.com    -> naviagate to the screen Budget Module -> B&F Review
+
+
+-----------------------------------------------------------------------
+This is an Auto Generated mail.Kindly do not reply
+-----------------------------------------------------------------------
+
+</div>

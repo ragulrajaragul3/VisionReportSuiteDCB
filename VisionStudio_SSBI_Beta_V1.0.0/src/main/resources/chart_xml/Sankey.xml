@@ -1,0 +1,8 @@
+<CHART_XML>
+    <chart baseFontSize="12" linkcolor="blend" legendItemFontSize="12" legendItemFont=" Roboto,Helvetica,Arial,sans-serif">
+       #NODE_TAG#
+       #LINK_TAG#
+    </chart>
+    <Description>Sankey Diagram</Description>
+    <SWF_FILE_NAME>Sankey</SWF_FILE_NAME>
+</CHART_XML>

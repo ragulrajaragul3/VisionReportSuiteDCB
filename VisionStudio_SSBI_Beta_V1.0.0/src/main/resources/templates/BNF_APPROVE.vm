@@ -1,0 +1,13 @@
+<div style='font-family: "Myriad Pro Regular",Century Gothic;'>                                    
+                                                            
+Dear ${mailAlert.toUserName},
+
+The User ${mailAlert.makerUserName} Approved and Locked the budget for the below Details
+
+Country : ${mailAlert.country}, LE Book : ${mailAlert.leBook}, Year : ${mailAlert.year}, Data Source : ${mailAlert.dataSource}
+
+-----------------------------------------------------------------------
+This is an Auto Generated mail.Kindly do not reply
+-----------------------------------------------------------------------
+
+</div>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<md:EntityDescriptor entityID="https://auth.pingone.com.au/4f5b1315-41a3-414e-9968-3dd093e8f273" ID="DUp57Bcq-y4RtkrRLyYj2fYxtqR" xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata">
+  <md:IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate>
+            MIIDejCCAmKgAwIBAgIGAZaAAo7LMA0GCSqGSIb3DQEBCwUAMH4xCzAJBgNVBAYT
+            AlVTMRYwFAYDVQQKDA1QaW5nIElkZW50aXR5MRYwFAYDVQQLDA1QaW5nIElkZW50
+            aXR5MT8wPQYDVQQDDDZQaW5nT25lIFNTTyBDZXJ0aWZpY2F0ZSBmb3IgQWRtaW5p
+            c3RyYXRvcnMgZW52aXJvbm1lbnQwHhcNMjUwNDI5MDUyNjEzWhcNMjYwNDI5MDUy
+            NjEzWjB+MQswCQYDVQQGEwJVUzEWMBQGA1UECgwNUGluZyBJZGVudGl0eTEWMBQG
+            A1UECwwNUGluZyBJZGVudGl0eTE/MD0GA1UEAww2UGluZ09uZSBTU08gQ2VydGlm
+            aWNhdGUgZm9yIEFkbWluaXN0cmF0b3JzIGVudmlyb25tZW50MIIBIjANBgkqhkiG
+            9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyLq4tdbHFU/9E1M+AYeryUhvYhU+GCVqXUpX
+            j8C1iMbkwS5mEebFzBG1WyXB/jNHAE2N4pRMnfrTedA2c2+PMJkcc5FNWCZXXCFn
+            dyYW92iYZ+u5Os9mg9hkzMnYr9J6izCg4eiMcGyFlG1z2qH43AZfihHerFr932+r
+            fZQesX8omcMaWeVmCQ/QY9I4t/6qMA2K4WWDMrbXpY7vdqF29GqtrJS3c+f9mCKJ
+            gNLAa+9fnp7uGBy9ANO/5JRBRoDVWWj4VQnHlNqS7uFfGUlG+k9Uw2aQ1BlPFBWt
+            k0YJzE0/jPwjEnDUh/t4m7/J32cKo2IjyWUrL2qBZvnRMxa4OQIDAQABMA0GCSqG
+            SIb3DQEBCwUAA4IBAQCvQO/uAKXboDCL4uB3BSXMRK/BOWHQEWNT4aDQVmn3ZVa+
+            3vTC3b7KXiBFM95QYHS7vWQX9ITboqi0cwDr0z/MHqkOdL9E2FfPxUXUNt4E5cLh
+            Z5KXGY49rfEvWsNdIMd6rPbc2vFHOdSPCt3EImqxUc6BMi+fdFTjgrihJrYkMrbv
+            VyD+Td0fAv94NTIzz1t8OMdHp+nelKmURWaUw54B7PNtNzvyy+JK4bHwhzYVTyv2
+            EISH/bwaRctXk3Sk3AMcDTU3XvTScfYjQNTSYedxvbWnKA0sTUwAu2/hlxOpl0cc
+            i9l5gqKb9GNGk9Ff9iV0qsyf155pu3OBhSwgYnOz
+          </ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:SingleLogoutService Location="https://auth.pingone.com.au/4f5b1315-41a3-414e-9968-3dd093e8f273/saml20/idp/slo" Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect"/>
+    <md:SingleLogoutService Location="https://auth.pingone.com.au/4f5b1315-41a3-414e-9968-3dd093e8f273/saml20/idp/slo" Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"/>
+    <md:SingleSignOnService Location="https://auth.pingone.com.au/4f5b1315-41a3-414e-9968-3dd093e8f273/saml20/idp/sso" Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"/>
+    <md:SingleSignOnService Location="https://auth.pingone.com.au/4f5b1315-41a3-414e-9968-3dd093e8f273/saml20/idp/sso" Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect"/>
+    <saml:Attribute NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" Name="subject" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion"/>
+    <saml:Attribute NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" Name="email" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion"/>
+    <saml:Attribute NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:basic" Name="saml_subject" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion"/>
+  </md:IDPSSODescriptor>
+</md:EntityDescriptor>
